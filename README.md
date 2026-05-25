@@ -1,5 +1,5 @@
 # admin_civic.
-An flutter app for admin.
+An flutter app for admin.Intergrated with Civic Connect App.
 ## Getting Started
 
 This project is a starting point for a Flutter application.
