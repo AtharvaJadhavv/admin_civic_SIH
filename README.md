@@ -1,7 +1,5 @@
-# admin_civic
-
-A new Flutter project.
-
+# admin_civic.
+An flutter app for admin.
 ## Getting Started
 
 This project is a starting point for a Flutter application.
